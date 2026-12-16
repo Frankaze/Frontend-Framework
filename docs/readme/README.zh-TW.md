@@ -9,6 +9,7 @@
 | 專案 | 共用功能 |
 | --- | --- |
 | [framework_vue](framework_vue/README.zh-TW.md) | 產品網站共用的 Vue 3 基礎，不綁定任何 UI 元件庫 |
+| [framework_playwright](framework_playwright/README.zh-TW.md) | 產品網站共用的 Playwright 端對端測試基礎 |
 
 ## 方案與專案
 

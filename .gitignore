@@ -17,6 +17,16 @@ logs/
 
 
 # ==============================
+# Playwright
+# ==============================
+
+test-results/
+playwright-report/
+blob-report/
+**/playwright/.cache/
+
+
+# ==============================
 # Visual Studio
 # ==============================
 

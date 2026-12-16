@@ -10,6 +10,7 @@ Requires Node.js 24 and pnpm (enabled through corepack).
 | Project | Shared functionality |
 | --- | --- |
 | [framework_vue](framework_vue/README.md) | Vue 3 foundations shared by product web projects; independent of any UI component library |
+| [framework_playwright](framework_playwright/README.md) | Playwright end-to-end test foundations shared by product web projects |
 
 ## Solution and projects
 
